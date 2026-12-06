@@ -1,0 +1,17 @@
+{
+	"appId": "lk.elevensafari.app",
+	"appName": "Eleven Safari",
+	"webDir": "www",
+	"server": {
+		"url": "https://elevensafari.lk",
+		"cleartext": false,
+		"errorPath": "offline.html",
+		"allowNavigation": [
+			"elevensafari.lk",
+			"*.elevensafari.lk"
+		]
+	},
+	"android": {
+		"allowMixedContent": false
+	}
+}
